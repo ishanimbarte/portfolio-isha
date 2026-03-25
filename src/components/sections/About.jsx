@@ -3,13 +3,13 @@ import { RevealOnScroll } from "../RevealOnScroll";
 export const About = () => {
   const frontendSkills = [
     "React",
-    "Vue",
-    "TypeScript",
+    "HTML",
+    "CSS",
+    "JavaScript",
     "TailwindCSS",
-    "Svelte",
   ];
 
-  const backendSkills = ["Node.js", "Python", "AWS", "MongoDB", "GraphQL"];
+  const backendSkills = ["Node.js", "Python", "MongoDB"];
 
   return (
     <section
@@ -25,8 +25,7 @@ export const About = () => {
 
           <div className="rounded-xl p-8 border-white/10 border hover:-translate-y-1 transition-all">
             <p className="text-gray-300 mb-6">
-              Passionate developer with expertise in building scalable web
-              applications and creating innovative solutions.
+              a passionate and motivated web developer at the beginning of my journey in tech. I enjoy creating clean, responsive, and user-friendly websites that not only look good but also provide a smooth user experience.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -69,19 +68,18 @@ export const About = () => {
               <h3 className="text-xl font-bold mb-4"> 🏫 Education </h3>
               <ul className="list-disc list-inside text-gray-300 space-y-2">
                 <li>
-                  <strong> B.S. in Computer Science </strong> - XYZ University
-                  (2016-2020)
+                  <strong> Master of Computer Application </strong> - RTMNU University
+                  (2024-2026)
                 </li>
                 <li>
-                  Relevant Coursework: Data Structures, Web Development, Cloud
-                  Computing...
+                  Relevant Coursework: Web Development
                 </li>
               </ul>
             </div>
             <div className="p-6 rounded-xl border-white/10 border hover:-translate-y-1 transition-all">
               <h3 className="text-xl font-bold mb-4"> 💼 Work Experience </h3>
               <div className="space-y-4 text-gray-300">
-                <div>
+                {/* <div>
                   <h4 className="font-semibold">
                     {" "}
                     Software Engineer at ABC Corp (2020 - Present){" "}
@@ -90,18 +88,23 @@ export const About = () => {
                     Developed and maintained microservices for cloud-based
                     applications.
                   </p>
-                </div>
+                </div> */}
 
-                <div>
+                <ul className="space-y-2">
                   <h4 className="font-semibold">
                     {" "}
-                    Intern at DEF Startups (2019){" "}
+                    Intern at DEF Elite Associate (pursuing){" "}
                   </h4>
-                  <p>
-                    Assisted in building front-end components and integration
-                    REST APIs
-                  </p>
-                </div>
+                  <li>
+                    • Built responsive frontend interfaces using React and Tailwind CSS
+                  </li>
+                  <li>
+                    • Developed backend functionality using Node.js, Express.js and APIs
+                  </li>
+                  <li>
+                    • Worked with databases to store and manage data
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
